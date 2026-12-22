@@ -3,22 +3,19 @@ import { Alert, Button, Text, View } from 'react-native';
 export default function App() {
   return (
     <View>
-      <Text>EDUAPP - PLATAFORMA ESTUDIANTIL</Text>
-      <Text>Selecciona una opción del menú:</Text>
-
+      <Text>Unidad Educativa Técnico Salesiano</Text>
+      <Text>Bienvenidos a mi institución</Text>
       <Button
-        title="Mis cursos"
-        onPress={() => Alert.alert('Mis Cursos', 'Tienes 5 materias activas este quimestre')}
+        title="Oferta académica"
+        onPress={() => Alert.alert('Oferta académica', 'Especialidad de Desarrollo de Software')}
       />
-
       <Button
-        title="Tareas"
-        onPress={() => Alert.alert('Tareas Pendientes', 'Tienes 2 prácticas de programación por entregar')}
+        title="Horarios"
+        onPress={() => Alert.alert('Horarios', 'Clases de 07:00 a 13:30')}
       />
-
       <Button
-        title="Perfil"
-        onPress={() => Alert.alert('Perfil del Estudiante', 'Estudiante: Mateo Carrión - Desarrollo de Software')}
+        title="Contacto"
+        onPress={() => Alert.alert('Contacto', 'Teléfono: 2862213')}
       />
     </View>
   );
