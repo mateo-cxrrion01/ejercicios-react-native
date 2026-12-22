@@ -1,13 +1,15 @@
-import { View, Text, StyleSheet } from 'react-native';
+import { View, Text, Button, Alert, StyleSheet } from 'react-native';
 
 export default function App() {
   return (
     <View style={styles.contenedor}>
-      <View style={styles.tarjeta}>
-        <Text style={styles.titulo}>MI PERFIL</Text>
-        <Text style={styles.dato}>Nombre: Ana Pérez</Text>
-        <Text style={styles.dato}>Curso: Segundo BGU</Text>
-        <Text style={styles.dato}>Especialidad: Desarrollo de Software</Text>
+      <Text style={styles.texto}>Presiona el botón para recibir un saludo</Text>
+      <View style={styles.boton}>
+        <Button
+          title="PRESIONA AQUÍ"
+          color="#2563eb"
+          onPress={() => Alert.alert('¡Saludos!', 'Este es mi tercer ejercicio en React Native')}
+        />
       </View>
     </View>
   );
@@ -16,28 +18,18 @@ export default function App() {
 const styles = StyleSheet.create({
   contenedor: {
     flex: 1,
-    backgroundColor: '#e2e8f0',
+    backgroundColor: '#f1f5f9',
     justifyContent: 'center',
     alignItems: 'center',
     padding: 20,
   },
-  tarjeta: {
-    width: '100%',
-    backgroundColor: '#ffffff',
-    padding: 24,
-    borderRadius: 15,
-    elevation: 4,
-  },
-  titulo: {
-    fontSize: 22,
-    fontWeight: 'bold',
-    color: '#0f172a',
-    marginBottom: 15,
+  texto: {
+    fontSize: 18,
+    color: '#1e293b',
+    marginBottom: 20,
     textAlign: 'center',
   },
-  dato: {
-    fontSize: 16,
-    color: '#334155',
-    marginBottom: 8,
+  boton: {
+    width: '80%',
   },
 });
